@@ -1,3 +1,3 @@
-1. [Home](/)
-2. Contribute
-3. Documentation
+1. [Home](Home)
+2. [Contribute](Contribute)
+3. [Documentation](Documentation)
