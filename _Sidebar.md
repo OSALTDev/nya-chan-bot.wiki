@@ -1,2 +1,3 @@
 1. Home
-2. þþ
+2. Contribute
+3. Documentation
