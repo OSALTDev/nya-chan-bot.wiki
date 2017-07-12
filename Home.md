@@ -5,5 +5,6 @@
   2. [What does Nya Chan do ?](#What)
 
 ## Who is Nya Chan ?
-
+Nya Chan is a Discord Bot coded in Python.
 ## What does Nya Chan do ?
+She does allll kind if things !
