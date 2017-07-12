@@ -1,0 +1,1 @@
+Picture "[Neko Wikipe-tan](https://commons.wikimedia.org/wiki/File:Neko_Wikipe-tan.png)" by [w:User:Kasuga~enwiki](https://en.wikipedia.org/wiki/User:Kasuga~enwiki) under [CC](https://creativecommons.org/licenses/by-sa/2.5/)
